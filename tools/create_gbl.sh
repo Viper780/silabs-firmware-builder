@@ -81,7 +81,7 @@ fw_variant="$(yq -r '.fw_variant' "$gbl_config")"
 baudrate="$(yq -r '.baudrate' "$gbl_config")"
 
 case "$fw_type" in
-    zigbee_ncp|zigbee_router)
+    zigbee_ncp*|zigbee_router)
         component="zigbee"
         application_flag="--app"
         ;;
