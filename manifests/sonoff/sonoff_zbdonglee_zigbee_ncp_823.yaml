@@ -1,6 +1,6 @@
 name: SONOFF DONGLE-E Zigbee NCP (EmberZNet 8.2.3)
 device: EFR32MG21A020F768IM32
-base_project: src/zigbee_ncp
+base_project: src/zigbee_ncp_2025_6
 sdk: "simplicity_sdk:2025.6.3"
 toolchain: "gcc:12.2.1"
 
