@@ -27,6 +27,7 @@ RUN set -e \
         commander/1.25.0 \
         slc-cli/6.0.25 \
         simplicity-sdk/2026.6.2 \
+        simplicity-sdk/2025.6.3 \
         zap/2026.09.18 \
     # Unused, remove to save space
     && slt --non-interactive uninstall --force llvm-arm-toolchain-for-embedded \
